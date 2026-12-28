@@ -1,0 +1,12 @@
+{
+    "enabled": true,
+    "questions_per_test": 30,
+    "max_errors_to_pass": 3,
+    "exam_minutes": 20,
+    "adaptive_ratio": 0.5,
+    "question_cooldown_sessions": 12,
+    "question_cooldown_days": 10,
+    "max_per_chapter": 4,
+    "max_per_argument": 2,
+    "daily_rollover_hour": null
+}

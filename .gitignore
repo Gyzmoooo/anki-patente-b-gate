@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+user_files/
+*.db
+*.sqlite3
+*.ankiaddon
+meta.json
